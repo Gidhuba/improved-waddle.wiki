@@ -1,0 +1,1 @@
+![trust lost](https://www.google.com/url?sa=i&url=https%3A%2F%2Fadamah.media%2F&psig=AOvVaw0O2jISbGWzJTXL-9Ui0vBZ&ust=1649370706538000&source=images&cd=vfe&ved=0CAoQjRxqFwoTCPjnwPy-gPcCFQAAAAAdAAAAABAU)Welcome to the improved-waddle wiki!
